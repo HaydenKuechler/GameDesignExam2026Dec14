@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Blueprints/BP_ExamCharacter.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/Actors/BP_Hazard.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/Core/GM_RelicHunt.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Levels/L_FinalTest.umap",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/UI/WBP_HUD.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/UI/WBP_EndScreen.uasset"
+			]
+		}
+	]
+}

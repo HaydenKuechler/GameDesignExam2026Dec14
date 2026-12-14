@@ -14,11 +14,12 @@
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Levels/L_MainMenu.umap",
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/UI/WBP_MainMenu.uasset",
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/Actors/BP_MovingPlatform.uasset",
-				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/Blueprints/Week_12_Audio/BP_MovingPlatform.uasset",
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Materials/MI_Hazard_Red.uasset",
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Materials/M_MovingPlatform.uasset",
 				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Materials/MI_Platform_Green.uasset",
-				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Materials/MI_Relic_Yellow.uasset"
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamBase/Materials/MI_Relic_Yellow.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/_ExamSolution/Actors/BP_Relic.uasset",
+				"C:/Users/casua/Documents/HK_Exam_Gamedesign/Content/Blueprints/Week_12_Audio/BP_MovingPlatform.uasset"
 			]
 		}
 	]
